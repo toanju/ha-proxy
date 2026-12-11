@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.4](https://github.com/toanju/ha-proxy/compare/v0.7.3...v0.7.4) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update gcr.io/distroless/cc-debian13 docker digest to d3060f1 ([#285](https://github.com/toanju/ha-proxy/issues/285)) ([4501a92](https://github.com/toanju/ha-proxy/commit/4501a92801860678eb5ddf80d530502e940923ee))
+
 ## [0.7.3](https://github.com/toanju/ha-proxy/compare/v0.7.2...v0.7.3) (2026-12-05)
 
 
