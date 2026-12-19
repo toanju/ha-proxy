@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.6](https://github.com/toanju/ha-proxy/compare/v0.7.5...v0.7.6) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update rust:1.100.1-slim docker digest to bdf548b ([#294](https://github.com/toanju/ha-proxy/issues/294)) ([aca66b3](https://github.com/toanju/ha-proxy/commit/aca66b37aa2912dac0f5869395eba6556d0e2e68))
+
 ## [0.7.5](https://github.com/toanju/ha-proxy/compare/v0.7.4...v0.7.5) (2026-12-19)
 
 
