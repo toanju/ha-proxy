@@ -1,5 +1,5 @@
 # ── Stage 1: build ──────────────────────────────────────────────────────────
-FROM rust:1.100.1-slim@sha256:996ea1f6b13cbc7c6af06cca5e109a178aadc9717bfcd58ca64240f9bbc15e7c AS builder
+FROM rust:1.100.1-slim@sha256:b8045c47a5ba54672e6385f68219693b246593369c73d6c77396e464aae9c128 AS builder
 
 WORKDIR /build
 
