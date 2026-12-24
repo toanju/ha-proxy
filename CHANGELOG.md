@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.7](https://github.com/toanju/ha-proxy/compare/v0.7.6...v0.7.7) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update rust:1.100.1-slim docker digest to ad7ede6 ([#298](https://github.com/toanju/ha-proxy/issues/298)) ([cd414f1](https://github.com/toanju/ha-proxy/commit/cd414f19576d914a341a8f367494b001ed906a45))
+
 ## [0.7.6](https://github.com/toanju/ha-proxy/compare/v0.7.5...v0.7.6) (2026-12-19)
 
 
