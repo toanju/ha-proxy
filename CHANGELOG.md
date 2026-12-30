@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.8.0](https://github.com/toanju/ha-proxy/compare/v0.7.7...v0.8.0) (2026-12-30)
+
+
+### Features
+
+* **deps:** update rust docker tag to v1.101.0 ([#304](https://github.com/toanju/ha-proxy/issues/304)) ([44fccd4](https://github.com/toanju/ha-proxy/commit/44fccd46d0204e57006f1b78c4a4ddb2a8c99d71))
+
+
+### Bug Fixes
+
+* **deps:** update rust:1.101.0-slim docker digest to 80ef3a3 ([#307](https://github.com/toanju/ha-proxy/issues/307)) ([635a3c5](https://github.com/toanju/ha-proxy/commit/635a3c5c14f25854fa5f4784fcbc1a31cb84726e))
+* **deps:** update rust:1.101.0-slim docker digest to dd77d35 ([#306](https://github.com/toanju/ha-proxy/issues/306)) ([51e2782](https://github.com/toanju/ha-proxy/commit/51e2782a8772f8ceb65a77507e5390439f88db4a))
+
 ## [0.7.7](https://github.com/toanju/ha-proxy/compare/v0.7.6...v0.7.7) (2026-12-24)
 
 
